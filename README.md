@@ -98,5 +98,8 @@ The system utilizes Shell's `source` (`.`) and `export` mechanisms to manage the
 
 * [ ] **Direct URL Support**: Implement `_scripts/download-url.sh` for non-API direct links.
 * [ ] **Extended Compression Support**: Support for `.7z` and `.tar.gz` using `7z`.
+    * [ ] <http://cheonhyeong.com/File/TH-Hak-4.0.0.7z>
+    * [ ] <https://github.com/lxgw/LxgwXiHei>
+    * [ ] <https://github.com/lxgw/LxgwNeoXiHei>
 * [ ] **Direct Font Downloads**: Support downloading raw font files (non-archive).
 * [ ] **Proxy Configuration**: Support for restricted network environments.
